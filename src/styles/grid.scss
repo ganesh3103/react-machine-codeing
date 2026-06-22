@@ -1,0 +1,17 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+  
+   div{
+    background-color: aqua;
+   }
+   .item1{
+     grid-column: 1/3;
+   }
+   .item2 {
+  grid-row: 2 / 4;
+}
+@keyframes identifier {
+  
+}
+}

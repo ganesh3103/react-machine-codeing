@@ -1,0 +1,36 @@
+
+button {
+    border: none;
+    background-color: blue;
+    font-style: normal;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.container {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   margin: 10px;
+
+ input{
+   height: 50px;
+   width: 200px;
+ }
+ input[type="text"]{
+    color: rgb(13, 255, 0);
+ }
+}
+button:hover {
+    color:orange;
+    cursor:grab;
+}
+
+.constainer1 > p{
+    background-color: plum;
+    color:green;
+   >h2{
+        color: white;
+   }
+}

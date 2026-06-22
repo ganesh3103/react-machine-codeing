@@ -1,0 +1,36 @@
+
+$primary-color:rgb(232, 203, 203);
+
+@mixin flex-center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+*{
+  margin: 0;
+}
+ .high-light {
+    color: rgb(58, 34, 178);
+    font-size: 30px;
+  }
+.container {
+  background-color: $primary-color;
+
+  h1:not(.high-light){
+    @include flex-center;
+    color: orange;
+  }
+ h2 {
+    color: rgb(225, 15, 116);
+    font-size: 30px;
+  }
+ 
+}
+h2{
+  color:brown
+}
+.semi-container{
+ background-color: chocolate;
+ @include flex-center;
+ justify-content:space-around;
+}

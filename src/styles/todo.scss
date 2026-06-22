@@ -1,0 +1,17 @@
+.main-todo-container {
+  display: flex;
+  flex-direction: column;
+  input {
+    font-size: 18px;
+    padding: 10px;
+    &::placeholder {
+      font-size: 18px;
+    }
+  }
+  .todo-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

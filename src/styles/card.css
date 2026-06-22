@@ -1,0 +1,6 @@
+.cont {
+  display:inline-block;
+    background: yellow;
+    margin-bottom: 10px;
+    gap: 10px;
+}

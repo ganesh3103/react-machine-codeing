@@ -1,0 +1,36 @@
+
+.buttonStyle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    button {
+        background-color: green;
+        transition:background-color 1s ease;
+    }
+    button:hover {
+        background-color: red;
+        cursor: pointer;
+    }
+  
+    @keyframes slides {
+        from {
+            transform: translateX(-100%);
+        }
+        to {
+            transform:translatex(0) ;
+        }
+    }
+      p {
+        animation:slides 1s ease-out;
+    }
+    @media (max-width:500px){
+        p{
+            background-color: aqua;
+        }
+        button{
+            animation: scale(10);
+        }
+    }
+
+}
