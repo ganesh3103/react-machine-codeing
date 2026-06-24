@@ -21,21 +21,16 @@ import Centeritem from "./Centeritem"
 import Interview from "./Interview"
 
 import QueMangaer from "./queMangaer"
-
+import { Routes ,Route} from "react-router-dom"
+import NoPageFound from "./NoPageFound"
+import { Undo } from "./Undo"
 function App() {
- const [openModel,setOpenModel] = useState(false)
-
-  return (
-    <div>
-      <Practise/>
-      
-     {/* <InfiniteScroll/> */}
-      {/* for model */}
-      {/* <button onClick={()=>setOpenModel(true)}>open model</button>
-      {openModel && <Model title="Model" desc="this is demo model" onClose={()=>setOpenModel(false)}/>} */}
-    {/* <Debounce/> */}
-    </div>
-
-  )
+ return(
+  <Routes>
+    <Route path="/" element={<Counter/>} />
+     <Route path="*" element={<NoPageFound/>} />
+     <Route path="undo" element={<Undo/>} />
+  </Routes>
+ )
 }
 export default App
